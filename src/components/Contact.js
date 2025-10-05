@@ -4,7 +4,7 @@ function Contact() {
   return (
     <section>
       <h2>Contact Us</h2>
-      <p>Get in touch with us via email or phone.</p>
+      <p>Just call me whenever you have a problem.</p>
     </section>
   );
 }
